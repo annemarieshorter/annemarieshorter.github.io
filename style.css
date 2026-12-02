@@ -780,3 +780,45 @@ body {
 }
 
 /* END OF COMPLETE STYLESHEET */
+
+
+/* Snow Day 20: two performance slots within one event card */
+.upcoming-show .snow-day-show {
+  background: linear-gradient(135deg, #fffaf1, #f5e8d0);
+}
+.snow-day-slots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 1.1rem;
+}
+.snow-day-slot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--cream);
+}
+.snow-day-slot time {
+  font-size: 1.65rem;
+  font-weight: 900;
+  line-height: 1.15;
+  color: var(--accent-dark);
+}
+.snow-day-slot strong {
+  font-size: 1rem;
+  line-height: 1.35;
+  color: var(--accent);
+}
+.snow-day-slot span, .snow-day-note {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.upcoming-show .snow-day-note {
+  margin: 1rem 0 0;
+}
+@media (max-width: 480px) {
+  .snow-day-slots { grid-template-columns: 1fr; }
+}
